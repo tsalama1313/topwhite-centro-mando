@@ -1,0 +1,50 @@
+{
+  "_meta": {
+    "fuente": "ERP Ninox Net - /Stk/jsGetPagedStock (stock actual, tipo=Producto, tipof=venta)",
+    "fecha_extraccion": "2026-06-10",
+    "sucursales": ["Lomitas", "Palermo Off", "Armenia", "Villa del Parque"],
+    "criterio_lanzamiento": "Tag TEMPORADA (Tipo 3) del articulo. Invierno 2026 (id 455) = lanzados Mar-May 2026. Verano 2026 (id 451) = lanzados Ago 2025-Feb 2026.",
+    "medida": "Unidades en stock = columna Total del stock (fisico disponible) sumado por categoria, solo unidades != 0",
+    "categoria": "Tag de Tipo 1 del articulo (categoria), con subcategorias agrupadas a su categoria padre. 34 articulos sin tag de categoria se asignaron por prefijo de codigo."
+  },
+  "Invierno 2026": [
+    {"cat":"TOPS","units":1943,"arts":25,"Lomitas":542,"Palermo Off":503,"Armenia":410,"Villa del Parque":488},
+    {"cat":"BODIES","units":996,"arts":23,"Lomitas":254,"Palermo Off":293,"Armenia":204,"Villa del Parque":245},
+    {"cat":"BUZOS","units":338,"arts":9,"Lomitas":61,"Palermo Off":104,"Armenia":63,"Villa del Parque":110},
+    {"cat":"PANTALONES","units":314,"arts":8,"Lomitas":73,"Palermo Off":83,"Armenia":63,"Villa del Parque":95},
+    {"cat":"SHORTS","units":239,"arts":4,"Lomitas":52,"Palermo Off":65,"Armenia":60,"Villa del Parque":62},
+    {"cat":"VESTIDOS","units":218,"arts":7,"Lomitas":62,"Palermo Off":69,"Armenia":38,"Villa del Parque":49},
+    {"cat":"DENIM","units":215,"arts":5,"Lomitas":29,"Palermo Off":59,"Armenia":31,"Villa del Parque":96},
+    {"cat":"SWEATERS","units":189,"arts":5,"Lomitas":57,"Palermo Off":48,"Armenia":32,"Villa del Parque":52},
+    {"cat":"MINIS","units":120,"arts":5,"Lomitas":27,"Palermo Off":31,"Armenia":30,"Villa del Parque":32},
+    {"cat":"REMERAS","units":114,"arts":5,"Lomitas":14,"Palermo Off":53,"Armenia":23,"Villa del Parque":24},
+    {"cat":"SET","units":107,"arts":4,"Lomitas":25,"Palermo Off":32,"Armenia":25,"Villa del Parque":25},
+    {"cat":"CAMPERAS","units":84,"arts":6,"Lomitas":23,"Palermo Off":25,"Armenia":17,"Villa del Parque":19},
+    {"cat":"CAMISAS","units":81,"arts":2,"Lomitas":21,"Palermo Off":26,"Armenia":15,"Villa del Parque":19},
+    {"cat":"CORSETS","units":79,"arts":2,"Lomitas":19,"Palermo Off":36,"Armenia":18,"Villa del Parque":6},
+    {"cat":"ACCESORIOS","units":34,"arts":1,"Lomitas":9,"Palermo Off":11,"Armenia":6,"Villa del Parque":8},
+    {"cat":"MONOS","units":16,"arts":1,"Lomitas":1,"Palermo Off":7,"Armenia":4,"Villa del Parque":4},
+    {"cat":"SACOS Y BLAZERS","units":12,"arts":1,"Lomitas":0,"Palermo Off":0,"Armenia":0,"Villa del Parque":12},
+    {"cat":"BERMUDAS","units":5,"arts":1,"Lomitas":3,"Palermo Off":0,"Armenia":0,"Villa del Parque":2}
+  ],
+  "Verano 2026": [
+    {"cat":"TOPS","units":1282,"arts":44,"Lomitas":303,"Palermo Off":321,"Armenia":275,"Villa del Parque":383},
+    {"cat":"BODIES","units":373,"arts":30,"Lomitas":20,"Palermo Off":36,"Armenia":85,"Villa del Parque":232},
+    {"cat":"SHORTS","units":292,"arts":19,"Lomitas":56,"Palermo Off":83,"Armenia":59,"Villa del Parque":94},
+    {"cat":"CORSETS","units":200,"arts":6,"Lomitas":29,"Palermo Off":55,"Armenia":44,"Villa del Parque":72},
+    {"cat":"VESTIDOS","units":196,"arts":19,"Lomitas":28,"Palermo Off":34,"Armenia":16,"Villa del Parque":118},
+    {"cat":"REMERAS","units":130,"arts":10,"Lomitas":26,"Palermo Off":27,"Armenia":25,"Villa del Parque":52},
+    {"cat":"SET","units":87,"arts":11,"Lomitas":9,"Palermo Off":26,"Armenia":26,"Villa del Parque":26},
+    {"cat":"MINIS","units":47,"arts":3,"Lomitas":17,"Palermo Off":4,"Armenia":10,"Villa del Parque":16},
+    {"cat":"MONOS","units":26,"arts":1,"Lomitas":0,"Palermo Off":9,"Armenia":0,"Villa del Parque":17},
+    {"cat":"FALDAS","units":14,"arts":5,"Lomitas":0,"Palermo Off":4,"Armenia":6,"Villa del Parque":4},
+    {"cat":"CAMISAS","units":11,"arts":1,"Lomitas":0,"Palermo Off":5,"Armenia":0,"Villa del Parque":6},
+    {"cat":"PANTALONES","units":11,"arts":2,"Lomitas":0,"Palermo Off":1,"Armenia":0,"Villa del Parque":10},
+    {"cat":"ACCESORIOS","units":10,"arts":2,"Lomitas":2,"Palermo Off":4,"Armenia":0,"Villa del Parque":4},
+    {"cat":"SWEATERS","units":7,"arts":3,"Lomitas":0,"Palermo Off":4,"Armenia":2,"Villa del Parque":1},
+    {"cat":"BIKINI","units":7,"arts":3,"Lomitas":0,"Palermo Off":3,"Armenia":0,"Villa del Parque":4},
+    {"cat":"DENIM","units":2,"arts":1,"Lomitas":0,"Palermo Off":2,"Armenia":0,"Villa del Parque":0},
+    {"cat":"CAMPERAS","units":2,"arts":1,"Lomitas":0,"Palermo Off":0,"Armenia":0,"Villa del Parque":2},
+    {"cat":"BERMUDAS","units":1,"arts":1,"Lomitas":0,"Palermo Off":1,"Armenia":0,"Villa del Parque":0}
+  ]
+}

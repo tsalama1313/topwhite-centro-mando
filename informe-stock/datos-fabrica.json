@@ -1,0 +1,47 @@
+{
+  "_meta": {
+    "descripcion": "Stock de la sucursal Fábrica por categoría, separado por canal. WhatsApp = depósito 'Mayorista' (ex Fabrica). Tiendanube = depósito 'Tienda minorista'.",
+    "fuente": "ERP Ninox Net /Stk/jsGetPagedStock, sucursal 2 (Fábrica), depósitos Mayorista y Tienda minorista, por temporada.",
+    "excluido": "Sub-líneas / otras marcas EXCLUIDAS del informe: Tienda Napoli, Cherry, Kiwano (artIds 4495,4281,4501,4530,4430,4500,4560). Sólo afectaban Verano/WhatsApp.",
+    "fecha": "2026-06-10"
+  },
+  "Invierno 2026": {
+    "TOPS": {"wsp": 1983, "tn": 1566},
+    "DENIM": {"wsp": 462, "tn": 127},
+    "SHORTS": {"wsp": 96, "tn": 375},
+    "PANTALONES": {"wsp": 197, "tn": 320},
+    "ACCESORIOS": {"wsp": 60, "tn": 77},
+    "CAMPERAS": {"wsp": 154, "tn": 108},
+    "BODIES": {"wsp": 659, "tn": 742},
+    "CAMISAS": {"wsp": 136, "tn": 43},
+    "BUZOS": {"wsp": 241, "tn": 242},
+    "SWEATERS": {"wsp": 197, "tn": 143},
+    "REMERAS": {"wsp": 188, "tn": 98},
+    "SET": {"wsp": 54, "tn": 33},
+    "VESTIDOS": {"wsp": 213, "tn": 257},
+    "SACOS Y BLAZERS": {"wsp": 24, "tn": 65},
+    "MINIS": {"wsp": 34, "tn": 41},
+    "CORSETS": {"wsp": 23, "tn": 17},
+    "BERMUDAS": {"wsp": 0, "tn": 4},
+    "MONOS": {"wsp": 14, "tn": 1}
+  },
+  "Verano 2026": {
+    "SHORTS": {"wsp": 619, "tn": 557},
+    "MONOS": {"wsp": 222, "tn": 16},
+    "BODIES": {"wsp": 1328, "tn": 706},
+    "TOPS": {"wsp": 2780, "tn": 1844},
+    "SET": {"wsp": 718, "tn": 231},
+    "VESTIDOS": {"wsp": 787, "tn": 418},
+    "CORSETS": {"wsp": 525, "tn": 103},
+    "DENIM": {"wsp": 1, "tn": 3},
+    "BIKINI": {"wsp": 115, "tn": 66},
+    "SWEATERS": {"wsp": 32, "tn": 3},
+    "ACCESORIOS": {"wsp": 21, "tn": 3},
+    "REMERAS": {"wsp": 216, "tn": 102},
+    "MINIS": {"wsp": 47, "tn": 14},
+    "PANTALONES": {"wsp": 23, "tn": 21},
+    "FALDAS": {"wsp": 35, "tn": 29},
+    "CAMPERAS": {"wsp": 6, "tn": 0},
+    "CAMISAS": {"wsp": 3, "tn": 0}
+  }
+}

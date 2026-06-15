@@ -1,0 +1,34 @@
+# ───────────────── Secretos — NUNCA versionar ─────────────────
+.erp_creds
+.vemco_key
+.supabase_token
+.supabase_db
+.gh_token
+*.key
+.env
+.env.*
+**/.env
+**/.env.*
+
+# ───────────────── Dependencias y builds ─────────────────
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+
+# ───────────────── Logs y archivos transitorios ─────────────────
+*.log
+**/*.log
+ingesta/*.log
+informe-diario.txt
+
+# ───────────────── Salidas generadas del informe ─────────────────
+informe-stock/Informe_*.xlsx
+informe-stock/Informe_upload.xlsx
+informe-stock/*.csv
+
+# ───────────────── Basura del SO ─────────────────
+.DS_Store
+**/.DS_Store
+Thumbs.db

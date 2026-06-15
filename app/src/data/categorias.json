@@ -1,0 +1,129 @@
+{
+ "alcance": "todos_los_canales",
+ "periodo": {
+  "desde": "2026-06-01",
+  "hasta": "2026-06-07"
+ },
+ "categorias": [
+  {
+   "categoria": "Tops",
+   "ventas": 17713822,
+   "unidades": 750,
+   "precio_prom": 23618
+  },
+  {
+   "categoria": "Shorts",
+   "ventas": 9365815,
+   "unidades": 254,
+   "precio_prom": 36873
+  },
+  {
+   "categoria": "Bodies",
+   "ventas": 8741181,
+   "unidades": 363,
+   "precio_prom": 24080
+  },
+  {
+   "categoria": "Pantalones",
+   "ventas": 6504164,
+   "unidades": 103,
+   "precio_prom": 63147
+  },
+  {
+   "categoria": "Sacos Y Blazers",
+   "ventas": 5981053,
+   "unidades": 104,
+   "precio_prom": 57510
+  },
+  {
+   "categoria": "Denim",
+   "ventas": 5759486,
+   "unidades": 106,
+   "precio_prom": 54335
+  },
+  {
+   "categoria": "Buzos",
+   "ventas": 5187317,
+   "unidades": 91,
+   "precio_prom": 57003
+  },
+  {
+   "categoria": "Sweaters",
+   "ventas": 5171805,
+   "unidades": 121,
+   "precio_prom": 42742
+  },
+  {
+   "categoria": "Set",
+   "ventas": 4064326,
+   "unidades": 139,
+   "precio_prom": 29240
+  },
+  {
+   "categoria": "Camperas",
+   "ventas": 3068740,
+   "unidades": 17,
+   "precio_prom": 180514
+  },
+  {
+   "categoria": "Corsets",
+   "ventas": 2332952,
+   "unidades": 49,
+   "precio_prom": 47611
+  },
+  {
+   "categoria": "Minis",
+   "ventas": 1106481,
+   "unidades": 12,
+   "precio_prom": 92207
+  },
+  {
+   "categoria": "Remeras",
+   "ventas": 668709,
+   "unidades": 26,
+   "precio_prom": 25720
+  },
+  {
+   "categoria": "Camisas",
+   "ventas": 433950,
+   "unidades": 6,
+   "precio_prom": 72325
+  },
+  {
+   "categoria": "Vestidos",
+   "ventas": 379521,
+   "unidades": 5,
+   "precio_prom": 75904
+  },
+  {
+   "categoria": "Monos",
+   "ventas": 191880,
+   "unidades": 5,
+   "precio_prom": 38376
+  },
+  {
+   "categoria": "Accesorios",
+   "ventas": 171461,
+   "unidades": 5,
+   "precio_prom": 34292
+  },
+  {
+   "categoria": "Gift Card",
+   "ventas": 100000,
+   "unidades": 1,
+   "precio_prom": 100000
+  },
+  {
+   "categoria": "Bikini",
+   "ventas": 55400,
+   "unidades": 2,
+   "precio_prom": 27700
+  },
+  {
+   "categoria": "Bermudas",
+   "ventas": 18910,
+   "unidades": 0,
+   "precio_prom": null
+  }
+ ]
+}
