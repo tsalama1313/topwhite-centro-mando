@@ -9,6 +9,9 @@
 .env.*
 **/.env
 **/.env.*
+# ...pero SÍ versionar las plantillas de ejemplo (solo placeholders)
+!.env.example
+!**/.env.example
 
 # ───────────────── Dependencias y builds ─────────────────
 node_modules/
